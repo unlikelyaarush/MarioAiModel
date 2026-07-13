@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Training checkpoints and intermediate models (only FINAL_* are committed)
+trained_models/baseline/
+trained_models/checkpoints/
+
+# Generated video output
+output/
+
+# Demo GIFs
+demo/
+tensorboard/
+
+# Leftover files from original repo
+Dockerfile
+LICENSE
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp

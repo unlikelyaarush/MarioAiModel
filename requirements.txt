@@ -1,0 +1,24 @@
+# Super Mario Bros PPO — Python 3.11
+# Install: pip install -r requirements.txt
+# Note: torch is installed with CUDA 11.8 — adjust the +cu118 suffix for your GPU/CPU setup.
+# CPU-only: pip install torch==2.7.1 torchvision==0.22.1
+
+# Core deep learning
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+
+# Mario environment
+gym==0.25.2
+gym-super-mario-bros==7.3.0
+nes_py==8.2.1
+
+# Vision preprocessing
+opencv-python==4.12.0.88
+numpy==1.26.4
+
+# Rendering (required by nes-py/gym)
+pyglet==1.5.21
+pygame==2.6.1
+
+# Training monitoring
+tensorboard==2.20.0
